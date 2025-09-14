@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Daily Prayers — Triumphant Land</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand"><h1>Triumphant Land</h1></div>
+      <button id="nav-toggle-5" class="nav-toggle" aria-label="Open navigation">☰</button>
+      <nav class="main-nav" id="main-nav-5">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="ministries.html" class="nav-link">Ministries</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="prayers.html" class="nav-link active">Daily Prayers</a></li>
+          <li><a href="donate.html" class="nav-link cta">Donate</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page">
+      <h2>Daily Prayers</h2>
+
+      <article class="prayer">
+        <h3>Morning Prayer</h3>
+        <p>Father, thank You for a new day. Fill us with Your Spirit, guide our steps and let Your will be done in our lives. In Jesus’ name, Amen.</p>
+      </article>
+
+      <article class="prayer">
+        <h3>Prayer for Provision</h3>
+        <p>Lord, provide for every need — spiritual, physical and financial. Open doors, bless the work of our hands, and multiply our resources. Amen.</p>
+      </article>
+
+      <article class="prayer">
+        <h3>Prayer for Healing</h3>
+        <p>Healer God, touch those who are sick, bring strength to the weak and comfort to the hurting. Bring restoration and hope in Jesus’ name.</p>
+      </article>
+
+      <p class="note">You may copy and share these prayers. Want more? Let us know and we’ll add personalized prayers and a prayer request form.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2025 Triumphant Land International Gospel Church</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
